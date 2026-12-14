@@ -1,0 +1,29 @@
+[
+  {
+    "order_id": "O1",
+    "payments": {
+      "GIFT_CARD": 2000,
+      "WALLET": 3000,
+      "CREDIT_CARD": 5000
+    }
+  },
+  {
+    "order_id": "O2",
+    "payments": {
+      "CREDIT_CARD": 1500
+    }
+  },
+  {
+    "order_id": "O3",
+    "payments": {
+      "WALLET": 200,
+      "CREDIT_CARD": 900
+    }
+  },
+  {
+    "order_id": "O4",
+    "payments": {
+      "WALLET": 500
+    }
+  }
+]

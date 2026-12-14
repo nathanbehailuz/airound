@@ -1,1 +1,7 @@
-{"tolerance_cents": 2}
+{
+  "refund_priority": [
+    "GIFT_CARD",
+    "WALLET",
+    "CREDIT_CARD"
+  ]
+}

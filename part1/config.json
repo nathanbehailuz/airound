@@ -1,0 +1,7 @@
+{
+  "refund_priority": [
+    "GIFT_CARD",
+    "WALLET",
+    "CREDIT_CARD"
+  ]
+}
