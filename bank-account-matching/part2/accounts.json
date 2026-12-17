@@ -1,0 +1,61 @@
+[
+  {
+    "account_id": "a_09",
+    "merchant_id": "m_1",
+    "holder_name": "Maya Chen",
+    "aliases": [
+      "M. Chen",
+      "Maya C",
+      "Maya Chen"
+    ]
+  },
+  {
+    "account_id": "a_12",
+    "merchant_id": "m_2",
+    "holder_name": "Maya Chen",
+    "aliases": []
+  },
+  {
+    "account_id": "a_31",
+    "merchant_id": "m_1",
+    "holder_name": "River & Co.",
+    "aliases": [
+      "River Trading",
+      "RC"
+    ]
+  },
+  {
+    "account_id": "a_07",
+    "merchant_id": "m_1",
+    "holder_name": "River Co",
+    "aliases": [
+      "RC"
+    ]
+  },
+  {
+    "account_id": "a_24",
+    "merchant_id": "m_1",
+    "holder_name": "Sam O’Neil",
+    "aliases": [
+      "Sam ONeil"
+    ]
+  },
+  {
+    "account_id": "a_18",
+    "merchant_id": "m_3",
+    "holder_name": "Zoë Bekele",
+    "aliases": []
+  },
+  {
+    "account_id": "a_25",
+    "merchant_id": "m_2",
+    "holder_name": "River & Co.",
+    "aliases": []
+  },
+  {
+    "account_id": "a_42",
+    "merchant_id": "m_1",
+    "holder_name": "Maya C",
+    "aliases": []
+  }
+]

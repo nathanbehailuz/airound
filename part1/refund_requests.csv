@@ -1,6 +1,0 @@
-request_id,order_id,amount_cents
-R1,O1,6000
-R2,O2,1501
-R3,O3,500
-R4,O4,0
-R5,O99,100
